@@ -1,0 +1,12 @@
+name: Répondre automatiquement à un e-mail
+steps:
+- action: load_latest_email
+  parameters:
+    folder: inbox
+- action: classify_email
+  parameters: {}
+- action: generate_response
+  parameters: {}
+- action: send_response
+  parameters:
+    to: client@example.com

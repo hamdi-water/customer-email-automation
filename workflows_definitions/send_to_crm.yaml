@@ -1,0 +1,8 @@
+name: Envoyer données au CRM
+steps:
+- action: extract_text_from_pdf
+  parameters:
+    file_path: data/devis_client.pdf
+- action: send_to_crm
+  parameters:
+    crm: SAP

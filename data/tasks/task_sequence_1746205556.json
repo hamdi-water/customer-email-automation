@@ -1,0 +1,83 @@
+[
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 432,
+      "y": 705,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205553.5162091
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 709,
+      "y": 738,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205553.911707
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 1000,
+      "y": 680,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205554.2066205
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 861,
+      "y": 666,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205554.429287
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 655,
+      "y": 666,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205554.627533
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 477,
+      "y": 643,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205554.824393
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 458,
+      "y": 639,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205555.0293806
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 478,
+      "y": 693,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205555.425511
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 880,
+      "y": 766,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205555.923493
+  }
+]

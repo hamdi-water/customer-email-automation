@@ -1,0 +1,25 @@
+[
+    {
+      "condition": {
+        "field": "subject",
+        "operator": "contains",
+        "value": "urgent"
+      },
+      "action": {
+        "type": "trigger_workflow",
+        "workflow": "urgent_processing.yaml"
+      }
+    },
+    {
+      "condition": {
+        "field": "amount",
+        "operator": "greater_than",
+        "value": 10000
+      },
+      "action": {
+        "type": "notify",
+        "message": "Montant élevé détecté"
+      }
+    }
+  ]
+  

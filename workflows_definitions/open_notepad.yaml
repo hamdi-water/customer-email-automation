@@ -1,0 +1,11 @@
+name: Ouvrir Notepad et écrire un message
+steps:
+- action: open_application
+  parameters:
+    application: notepad
+- action: wait
+  parameters:
+    seconds: 2
+- action: write_text
+  parameters:
+    text: Bonjour Hamdi

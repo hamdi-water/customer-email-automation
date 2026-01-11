@@ -1,0 +1,71 @@
+[
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 1026,
+      "y": 735,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205556.6616147
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 1026,
+      "y": 735,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205556.8296194
+  },
+  {
+    "type": "key_press",
+    "data": {
+      "key": "r"
+    },
+    "timestamp": 1746205557.1710591
+  },
+  {
+    "type": "key_press",
+    "data": {
+      "key": "e"
+    },
+    "timestamp": 1746205557.3192687
+  },
+  {
+    "type": "key_press",
+    "data": {
+      "key": "r"
+    },
+    "timestamp": 1746205557.3223243
+  },
+  {
+    "type": "key_press",
+    "data": {
+      "key": "t"
+    },
+    "timestamp": 1746205557.400377
+  },
+  {
+    "type": "key_press",
+    "data": {
+      "key": "e"
+    },
+    "timestamp": 1746205557.5104432
+  },
+  {
+    "type": "key_press",
+    "data": {
+      "key": "g"
+    },
+    "timestamp": 1746205557.581207
+  },
+  {
+    "type": "mouse_click",
+    "data": {
+      "x": 766,
+      "y": 704,
+      "button": "Button.left"
+    },
+    "timestamp": 1746205557.8569205
+  }
+]

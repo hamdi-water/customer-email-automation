@@ -1,0 +1,14 @@
+{"label":"ORDER_REF","pattern":[{"TEXT":{"REGEX":"\\b(?:SO|PO|SAL[- ]?QTN|SAL[- ]?ORD|SAL[- ]?INV|SE|PE|MR|JE|IS)[- ]?\\d+(?:[- ]?\\d+)?\\b"}}]}
+{"label":"ORDER_DATE","pattern":[{"TEXT":{"REGEX":"\\b(?:\\d{1,2}[-/.]\\d{1,2}[-/.]\\d{2,4}|(?:0?[1-9]|[12]\\d|3[01])\\s+(?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\\s+\\d{4})\\b"}}]}
+{"label":"DELIVERY_DATE","pattern":[{"TEXT":{"REGEX":"\\b(?:\\d{1,2}[-/.]\\d{1,2}[-/.]\\d{2,4}|(?:0?[1-9]|[12]\\d|3[01])\\s+(?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\\s+\\d{4})\\b"}}]}
+{"label":"EMAIL","pattern":[{"TEXT":{"REGEX":"\\b[\\w.+-]+@[\\w.-]+\\.[a-zA-Z]{2,}\\b"}}]}
+{"label":"PHONE_NUMBER","pattern":[{"TEXT":{"REGEX":"(?:(?:\\+|00)\\d{1,3})?[ .]?\\(?\\d{1,4}\\)?(?:[ .]?\\d{2,4}){2,4}"}}]}
+{"label":"TOTAL","pattern":[{"TEXT":{"REGEX":"\\btotal\\b"}},{"TEXT":{"REGEX":"\\d+(?:[.,]\\d+)?\\s*(?:EUR|TND|USD|€|\\$|DT)"}}]}
+{"label":"TAX","pattern":[{"TEXT":{"REGEX":"\\b\\d{1,2}(?:[.,]\\d+)?\\s*%?\\b"}}]}
+{"label":"PAYMENT_TERMS","pattern":[{"TEXT":{"REGEX":"(?i)\\bpaiement\\s+sous\\s+\\d+\\s+jours\\b"}}]}
+{"label":"SHIPPING_ADDRESS","pattern":[{"TEXT":{"REGEX":"\\d{1,4}\\s+(?:rue|avenue|cité|bd|impasse)?\\.?\\s*[\\wéèàêâûç'-]+(?:\\s+[\\wéèàêâûç'-]+)*[,.]?\\s*(?:\\d{4,5})?\\s*[\\wéèàêâûç'-]*"}}]}
+{"label":"BILLING_ADDRESS","pattern":[{"TEXT":{"REGEX":"\\d{1,4}\\s+(?:rue|avenue|cité|bd|impasse)?\\.?\\s*[\\wéèàêâûç'-]+(?:\\s+[\\wéèàêâûç'-]+)*[,.]?\\s*(?:\\d{4,5})?\\s*[\\wéèàêâûç'-]*"}}]}
+{"label":"ITEM_CODE","pattern":[{"TEXT":{"REGEX":"\\bPIN-[A-Z0-9]{3,}\\b"}}]}
+{"label":"ITEM_NAME","pattern":[{"TEXT":{"REGEX":"\\bBoîte\\s+de\\s+\\d+\\s+pins\\s+[\\wéèàû'-]+\\b"}}]}
+{"label":"QUANTITY","pattern":[{"TEXT":{"REGEX":"\\b\\d+\\s*(?:pcs|pièces|boîtes?)\\b"}}]}
+{"label":"MONEY","pattern":[{"TEXT":{"REGEX":"\\b\\d+(?:[.,]\\d+)?\\s*(?:EUR|TND|USD|€|\\$|DT)\\b"}}]}

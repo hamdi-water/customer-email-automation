@@ -1,0 +1,100 @@
+# --- Core ---
+# Dépendances de base pour la gestion des environnements, des requêtes HTTP, des manipulations de données, etc.
+python-dotenv           # Chargement des variables d'environnement depuis un fichier .env
+requests                # Pour effectuer des requêtes HTTP
+pandas                  # Pour la manipulation de données sous forme de DataFrame
+numpy                   # Calcul scientifique pour les opérations mathématiques
+beautifulsoup4          # Pour le scraping HTML et XML
+openpyxl                # Pour la lecture/écriture de fichiers Excel (.xlsx)
+PyYAML                  # Pour la gestion des fichiers YAML
+
+# --- Machine Learning & NLP ---
+# Bibliothèques pour l'apprentissage machine et le traitement du langage naturel
+#scikit-learn            # Machine learning - pour l'algorithme de classification, etc.
+joblib                  # Pour la sérialisation des modèles (sauvegarde et chargement)
+#transformers            # Pour les modèles de NLP basés sur la bibliothèque Hugging Face
+#torch                   # Deep learning - bibliothèque pour les modèles de réseaux neuronaux
+#sentence-transformers   # Pour transformer les phrases en embeddings
+nltk                    # Bibliothèque de traitement de langage naturel (tokenization, stopwords, etc.)
+spacy                   # NLP moderne - pour l'analyse de texte avancée (ner, dependency parsing, etc.)
+
+# --- OCR ---
+# Dépendances pour l'extraction de texte à partir d'images (OCR)
+pytesseract             # Lien avec Tesseract pour l'OCR
+opencv-python           # Pour la manipulation d'images
+Pillow                  # Traitement d'images - bibliothèque pour la manipulation d'images
+
+# --- PDF Generation ---
+# Bibliothèques pour la génération de fichiers PDF
+reportlab               # Pour la création de documents PDF personnalisés
+fpdf                    # Une autre bibliothèque pour la création de PDF
+
+# --- Email Handling ---
+# Bibliothèques pour la gestion des e-mails (lecture, envoi, validation)
+imapclient              # Pour la gestion des e-mails via IMAP
+pyzmail36               # Pour analyser les e-mails au format MIME
+email-validator         # Validation des adresses e-mails pour éviter les erreurs
+
+# --- Web Automation & Interaction ---
+# Bibliothèques pour l'automatisation de l'interface utilisateur et les interactions avec le système
+pyautogui               # Automation de l'interface graphique (clics, clavier, etc.)
+pygetwindow             # Pour obtenir les fenêtres ouvertes et interagir avec elles
+keyboard                # Pour simuler des pressions de touches
+mouse                   # Pour simuler des actions sur la souris
+pynput                  # Contrôle et surveillance des périphériques d'entrée (souris, clavier)
+
+# --- Web Framework & Dashboard ---
+# Frameworks pour la création du backend et des dashboards interactifs
+streamlit               # Pour construire des interfaces utilisateur interactives rapidement
+Flask                   # Micro-framework pour la création de web apps
+Flask-Login             # Pour gérer la gestion des sessions utilisateurs (authentification)
+Flask-SQLAlchemy        # Intégration de SQLAlchemy avec Flask pour l'accès à la base de données
+Flask-Cors              # Gestion des requêtes cross-origin (CORS) entre frontend et backend
+
+# --- Security ---
+# Bibliothèques pour la gestion de la sécurité (hashing, authentification 2FA)
+bcrypt                  # Pour le hashing des mots de passe
+pyotp                   # Pour l'authentification à deux facteurs (2FA)
+
+# --- Database ---
+# Dépendances pour l'intégration de bases de données
+psycopg2-binary         # Client PostgreSQL pour se connecter à une base de données PostgreSQL
+SQLAlchemy              # ORM pour gérer les interactions avec la base de données relationnelle
+sqlalchemy-utils  # Pour vérifier/créer la base automatiquement
+alembic
+
+# --- Logging & Monitoring ---
+# Outils pour la gestion des logs et la surveillance du système
+loguru                  # Pour un logging flexible et puissant
+watchdog                # Pour surveiller les fichiers ou dossiers en temps réel
+
+# --- CRM & API ---
+# Dépendances pour l'intégration de CRM et d'API tierces
+zeep                    # Client SOAP pour intégrer des services SAP
+fastapi                 # Framework web moderne pour la création d'API asynchrones
+uvicorn                 # Serveur ASGI pour exécuter des applications FastAPI
+
+# --- NLP Data & Tools ---
+# Outils supplémentaires pour le traitement de texte et l'analyse sémantique
+spacy                   # NLP avancé - pour l'analyse de texte, la reconnaissance d'entités nommées (NER), etc.
+nltk                    # Traitement du langage naturel de base
+textblob                # Pour l'analyse de sentiment, la correction grammaticale, etc.
+
+# --- Others ---
+# Bibliothèques utiles pour des tâches générales ou des utilitaires supplémentaires
+schedule                # Pour planifier des tâches récurrentes
+python-crontab          # Pour la gestion des tâches cron en Python
+uuid                    # Pour la génération d'identifiants uniques
+tqdm                    # Pour afficher des barres de progression dans les scripts
+
+# --- Dev & Test ---
+# Outils pour le développement et les tests
+pytest                  # Framework pour les tests unitaires
+coverage               # Outil pour mesurer la couverture des tests
+black                  # Formatter de code pour maintenir un code uniforme
+
+
+# --- WebSocket / PDF utils ---
+python-socketio
+PyMuPDF
+pdf2image

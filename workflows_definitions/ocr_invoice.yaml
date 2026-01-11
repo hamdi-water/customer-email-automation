@@ -1,0 +1,8 @@
+name: Extraction OCR d'une facture
+steps:
+- action: extract_text_from_pdf
+  parameters:
+    file_path: data/facture_2025.pdf
+- action: save_text_to_file
+  parameters:
+    output_path: data/output/facture_extrait.txt

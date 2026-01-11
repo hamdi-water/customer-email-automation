@@ -1,0 +1,29 @@
+name: Copier un texte d'une app à une autre
+steps:
+- action: open_application
+  parameters:
+    application: notepad
+- action: write_text
+  parameters:
+    text: Texte à copier
+- action: press_keys
+  parameters:
+    keys:
+    - ctrl
+    - a
+- action: press_keys
+  parameters:
+    keys:
+    - ctrl
+    - c
+- action: open_application
+  parameters:
+    application: wordpad
+- action: wait
+  parameters:
+    seconds: 1
+- action: press_keys
+  parameters:
+    keys:
+    - ctrl
+    - v
